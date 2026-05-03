@@ -1,0 +1,20 @@
+Time 1 → Time 2
+Attachment_T2 = 0.196*Attachment_T1 * + 0.740*CAR_T1 ***
+CAR_T2 = 0.961*CAR_T1 ***
+ER_T2 = 0.107*ER_T1 (ns) + 0.807*CAR_T1 ***
+WB_T2 = 0.056*WB_T1 (ns) + 0.886*ER_T2 ***
+
+Time 2 → Time 3
+Attachment_T3 = -0.126*Attachment_T2 (ns) + 1.029*CAR_T2 ***
+CAR_T3 = 0.951*CAR_T2 ***
+ER_T3 = 0.082*ER_T2 (ns) + -0.100*Attachment_T2 (ns) + 0.907*CAR_T2 ***
+WB_T3 = -0.040*WB_T2 (ns) + 0.157*ER_T3 (ns) + 0.199*Attachment_T2 (ns) + 0.583*CAR_T2 (ns)
+
+Indirect effects
+ind_att = 0.161 (ns)
+ind_er = 0.779 ***
+ind_serial = -0.013 (ns)
+direct_via_CAR2 = 0.615 (ns)
+total_effect = 1.543 (ns)
+
+*** p < 0.001, ** p < 0.01, * p < 0.05, (ns) not significant

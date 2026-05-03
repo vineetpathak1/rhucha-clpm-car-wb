@@ -1,0 +1,119 @@
+lavaan 0.6-21 ended normally after 67 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        31
+
+  Number of observations                           100
+  Number of missing patterns                         1
+
+Model Test User Model:
+                                                      
+  Test statistic                               672.534
+  Degrees of freedom                                20
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              1733.852
+  Degrees of freedom                                39
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.615
+  Tucker-Lewis Index (TLI)                       0.249
+                                                      
+  Robust Comparative Fit Index (CFI)             0.615
+  Robust Tucker-Lewis Index (TLI)                0.249
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)               -321.277
+  Loglikelihood unrestricted model (H1)         14.990
+                                                      
+  Akaike (AIC)                                 704.554
+  Bayesian (BIC)                               785.314
+  Sample-size adjusted Bayesian (SABIC)        687.409
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.571
+  90 Percent confidence interval - lower         0.535
+  90 Percent confidence interval - upper         0.609
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    1.000
+                                                      
+  Robust RMSEA                                   0.571
+  90 Percent confidence interval - lower         0.535
+  90 Percent confidence interval - upper         0.609
+  P-value H_0: Robust RMSEA <= 0.050             0.000
+  P-value H_0: Robust RMSEA >= 0.080             1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.512
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Observed
+  Observed information based on                Hessian
+
+Regressions:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  CAR_T2 ~                                                              
+    CAR_T1    (a1)    0.973    0.102    9.580    0.000    0.973    1.215
+    WB_T1     (b1)   -0.276    0.109   -2.541    0.011   -0.276   -0.365
+    Attc_T1 (att1)   -0.284    0.160   -1.775    0.076   -0.284   -0.360
+    ER_T1    (er1)    0.502    0.148    3.399    0.001    0.502    0.668
+  WB_T2 ~                                                               
+    WB_T1     (c1)   -0.356    0.230   -1.551    0.121   -0.356   -0.368
+    CAR_T1    (d1)    1.175    0.215    5.469    0.000    1.175    1.146
+    Attc_T1 (att2)   -0.846    0.338   -2.503    0.012   -0.846   -0.838
+    ER_T1    (er2)    0.935    0.312    2.992    0.003    0.935    0.970
+  CAR_T3 ~                                                              
+    CAR_T2    (a2)    1.152    0.128    8.969    0.000    1.152    0.889
+    WB_T2     (b2)    0.114    0.124    0.919    0.358    0.114    0.113
+    Attc_T2 (att3)   -0.116    0.169   -0.684    0.494   -0.116   -0.115
+    ER_T2    (er3)   -0.203    0.202   -1.001    0.317   -0.203   -0.204
+  WB_T3 ~                                                               
+    WB_T2     (c2)   -0.007    0.222   -0.032    0.974   -0.007   -0.008
+    CAR_T2    (d2)    1.035    0.230    4.509    0.000    1.035    0.857
+    Attc_T2 (att4)    0.047    0.303    0.154    0.878    0.047    0.049
+    ER_T2    (er4)   -0.075    0.362   -0.207    0.836   -0.075   -0.081
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  CAR_T1 ~~                                                             
+    WB_T1             0.928    0.137    6.767    0.000    0.928    0.919
+ .CAR_T2 ~~                                                             
+   .WB_T2             0.066    0.014    4.561    0.000    0.066    0.513
+ .CAR_T3 ~~                                                             
+   .WB_T3             0.089    0.017    5.248    0.000    0.089    0.617
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .CAR_T2            0.602    0.119    5.072    0.000    0.602    0.770
+   .WB_T2             0.643    0.251    2.563    0.010    0.643    0.643
+   .CAR_T3            0.438    0.148    2.955    0.003    0.438    0.433
+   .WB_T3             0.169    0.265    0.636    0.524    0.169    0.179
+    CAR_T1            4.545    0.098   46.595    0.000    4.545    4.660
+    WB_T1             4.591    0.103   44.378    0.000    4.591    4.438
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    CAR_T1            0.952    0.135    7.071    0.000    0.952    1.000
+    WB_T1             1.070    0.151    7.071    0.000    1.070    1.000
+   .CAR_T2            0.061    0.009    7.071    0.000    0.061    0.100
+   .WB_T2             0.272    0.038    7.071    0.000    0.272    0.272
+   .CAR_T3            0.081    0.011    7.071    0.000    0.081    0.079
+   .WB_T3             0.258    0.036    7.071    0.000    0.258    0.289
+
+R-Square:
+                   Estimate
+    CAR_T2            0.900
+    WB_T2             0.728
+    CAR_T3            0.921
+    WB_T3             0.711
+
